@@ -1,0 +1,6 @@
+# Compilados
+out/
+*.class
+
+# Partidas guardadas de cada jugador
+puntajes.txt

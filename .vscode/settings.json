@@ -1,0 +1,4 @@
+{
+    // Code Runner: ejecutar en la terminal para poder escribir (el panel Output no acepta entrada)
+    "code-runner.runInTerminal": true
+}
